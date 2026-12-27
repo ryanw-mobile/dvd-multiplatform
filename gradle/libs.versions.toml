@@ -1,6 +1,6 @@
 [versions]
 agp = "9.4.1"
-androidx-activityCompose = "1.13.0"
+androidx-activityCompose = "1.13.1"
 compose-plugin = "1.12.2"
 kotlin = "2.4.21"
 espresso-core = "3.7.0"
